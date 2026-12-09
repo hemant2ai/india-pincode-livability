@@ -1,4 +1,6 @@
-# PinCode-Locality-Radar
+# india-pincode-livability
+
+**Broker-free Indian neighbourhood check by pincode: live AQI, CPCB NAQI estimates, water/flood notes, and State RERA links.**
 
 > **Known Limits, Data Licenses & Disclaimer (Read Before Use)**
 > - **Data Sources & Licenses**: Air-quality metrics (`US AQI`, `PM2.5`, `PM10`) come from the [Open-Meteo Air Quality API](https://open-meteo.com/en/docs/air-quality-api) (`CC BY 4.0`, modelled/interpolated CAMS & regional data — not a hyper-local CPCB ground sensor). Interactive browser geocoding uses [OpenStreetMap Nominatim](https://nominatim.org/) (`ODbL`). RERA links point directly to official State RERA portals.

@@ -141,7 +141,7 @@ def estimate_cpcb_naqi(pm2_5: float | None, pm10: float | None) -> tuple[int | N
 def fetch_aqi(lat: float, lon: float, timeout: int = 12) -> dict[str, Any]:
     """Fetch current PM2.5, PM10, and US AQI from Open-Meteo Air Quality API."""
     url = OPEN_METEO_AQI_URL.format(lat=lat, lon=lon)
-    req = urllib.request.Request(url, headers={"User-Agent": "PinCode-Locality-Radar/2.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "india-pincode-livability/2.0"})
     with urllib.request.urlopen(req, timeout=timeout) as resp:
         payload = json.loads(resp.read().decode("utf-8"))
     current = payload.get("current") or {}
