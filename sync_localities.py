@@ -150,13 +150,50 @@ def build_locality_record(
     }
 
 
+def apply_aqi_deltas(
+    records: list[dict[str, Any]],
+    prev_by_pin: dict[str, dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Compute AQI change vs previous sync to flag sudden air-quality spikes."""
+    for rec in records:
+        prev = prev_by_pin.get(rec["pincode"], {})
+        prev_aqi = prev.get("us_aqi")
+        cur_aqi = rec.get("us_aqi")
+        if prev_aqi is not None and cur_aqi is not None:
+            delta = round(float(cur_aqi) - float(prev_aqi), 1)
+            rec["prev_us_aqi"] = prev_aqi
+            rec["aqi_delta"] = delta
+            rec["aqi_spike"] = delta >= 25
+        else:
+            rec["prev_us_aqi"] = prev_aqi
+            rec["aqi_delta"] = None
+            rec["aqi_spike"] = False
+    return records
+
+
+def load_previous_localities() -> dict[str, dict[str, Any]]:
+    """Load previous locality snapshot by pincode for change detection."""
+    if not JSON_OUT.exists():
+        return {}
+    try:
+        data = json.loads(JSON_OUT.read_text(encoding="utf-8"))
+        return {r["pincode"]: r for r in data.get("localities", []) if r.get("pincode")}
+    except (json.JSONDecodeError, OSError):
+        return {}
+
+
 def write_outputs(records: list[dict[str, Any]], generated_at: str) -> None:
     """Persist JSON, CSV, and README live snapshot."""
     DATA_DIR.mkdir(parents=True, exist_ok=True)
+    prev_by_pin = load_previous_localities()
+    apply_aqi_deltas(records, prev_by_pin)
+    spikes = [r for r in records if r.get("aqi_spike")]
+
     payload = {
         "generated_at": generated_at,
-        "source": "Open-Meteo Air Quality API + Official State RERA Portals",
+        "source": "Open-Meteo Air Quality API (CC BY 4.0) + Official State RERA Portals",
         "count": len(records),
+        "aqi_spikes_detected": len(spikes),
         "localities": records,
     }
     JSON_OUT.write_text(json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8")
@@ -169,6 +206,9 @@ def write_outputs(records: list[dict[str, Any]], generated_at: str) -> None:
         "lat",
         "lon",
         "us_aqi",
+        "prev_us_aqi",
+        "aqi_delta",
+        "aqi_spike",
         "aqi_category",
         "pm2_5",
         "pm10",

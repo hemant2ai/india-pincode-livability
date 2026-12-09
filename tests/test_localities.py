@@ -1,6 +1,6 @@
 import unittest
 
-from sync_localities import SEED_LOCALITIES, build_locality_record, classify_aqi
+from sync_localities import SEED_LOCALITIES, apply_aqi_deltas, build_locality_record, classify_aqi
 
 
 class TestPinCodeLocalityRadar(unittest.TestCase):
@@ -23,6 +23,14 @@ class TestPinCodeLocalityRadar(unittest.TestCase):
         rec_live = build_locality_record(seed, {"us_aqi": 72, "pm2_5": 21.5, "pm10": 40.0})
         self.assertEqual(rec_live["aqi_category"], "Moderate")
         self.assertEqual(rec_live["pm2_5"], 21.5)
+
+    def test_aqi_delta_and_spike_detection(self) -> None:
+        rec = build_locality_record(SEED_LOCALITIES[0], {"us_aqi": 115})
+        prev = {"560038": {"us_aqi": 80}}
+        apply_aqi_deltas([rec], prev)
+        self.assertEqual(rec["prev_us_aqi"], 80)
+        self.assertEqual(rec["aqi_delta"], 35.0)
+        self.assertTrue(rec["aqi_spike"])
 
 
 if __name__ == "__main__":

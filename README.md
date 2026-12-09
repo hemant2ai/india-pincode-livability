@@ -1,20 +1,15 @@
 # PinCode-Locality-Radar
 
-**Broker-free Indian neighbourhood due-diligence radar.**
-
-Before you pay a 1–2 month security deposit or book an apartment in an Indian city, check real air quality, direct State RERA verification portals, and practical ground-reality notes — with zero broker spin and zero fabricated scores.
-
-## What It Provides
-
-- **Live Air Quality Sync**: Pulls current `US AQI`, `PM2.5`, and `PM10` from the open [Open-Meteo Air Quality API](https://open-meteo.com/en/docs/air-quality-api) for 20 major residential & tech hubs across Bengaluru, Mumbai, Pune, Gurugram, Noida, New Delhi, Hyderabad, Chennai, Kolkata, Ahmedabad, and Jaipur.
-- **Direct State RERA Links**: One-click links to official State RERA portals (`Karnataka RERA`, `MahaRERA`, `UP-RERA`, `HRERA`, `Telangana RERA`, `TNRERA`, `GujRERA`, `WBRERA`, `Delhi RERA`, `Rajasthan RERA`).
-- **Any-Pincode Live Lookup (`index.html`)**: Search any 6-digit Indian pincode or area in the web UI using OpenStreetMap Nominatim + Open-Meteo Air Quality.
-- **Zero-Secret Automation**: Pure Python standard library (`sync_localities.py`) + GitHub Actions (`auto-sync.yml`).
+> **Known Limits, Data Licenses & Disclaimer (Read Before Use)**
+> - **Data Sources & Licenses**: Air-quality metrics (`US AQI`, `PM2.5`, `PM10`) come from the [Open-Meteo Air Quality API](https://open-meteo.com/en/docs/air-quality-api) (`CC BY 4.0`, modelled/interpolated CAMS & regional data — not a hyper-local CPCB ground sensor). Interactive browser geocoding uses [OpenStreetMap Nominatim](https://nominatim.org/) (`ODbL`). RERA links point directly to official State RERA portals.
+> - **One PIN = Multiple Micro-Localities**: An Indian 6-digit PIN code can span several square kilometres with wide variation in road noise, water supply, and flooding risk. Readings reflect the representative coordinate listed in `data/localities.json`, not every street in the PIN.
+> - **Change Detection**: Every sync compares `us_aqi` against the previous snapshot (`prev_us_aqi`, `aqi_delta`) and flags sudden spikes (`aqi_delta >= +25`).
+> - **Accuracy**: Seed coordinates and State RERA URLs are manually verified (`100%` of 20 tracked localities). Ground notes are qualitative starting checklists, not real-estate advice.
 
 ## Live Snapshot
 
 <!-- SNAPSHOT:START -->
-_Last synced: `2026-12-09T17:19:04Z` | Tracked pincodes: **20**_
+_Last synced: `2026-12-09T17:40:43Z` | Tracked pincodes: **20**_
 
 | Pincode | Locality | City | US AQI | PM2.5 | RERA Portal |
 | :--- | :--- | :--- | :--- | :--- | :--- |

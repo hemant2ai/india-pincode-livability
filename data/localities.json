@@ -1,7 +1,8 @@
 {
-  "generated_at": "2026-12-09T17:19:04Z",
-  "source": "Open-Meteo Air Quality API + Official State RERA Portals",
+  "generated_at": "2026-12-09T17:40:43Z",
+  "source": "Open-Meteo Air Quality API (CC BY 4.0) + Official State RERA Portals",
   "count": 20,
+  "aqi_spikes_detected": 0,
   "localities": [
     {
       "pincode": "560038",
@@ -17,7 +18,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "Karnataka RERA",
       "rera_url": "https://rera.karnataka.gov.in/",
-      "notes": "Metro Purple Line; high walkability"
+      "notes": "Metro Purple Line; high walkability",
+      "prev_us_aqi": 87,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     },
     {
       "pincode": "560034",
@@ -33,7 +37,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "Karnataka RERA",
       "rera_url": "https://rera.karnataka.gov.in/",
-      "notes": "Startup hub; check low-lying blocks for monsoon drainage"
+      "notes": "Startup hub; check low-lying blocks for monsoon drainage",
+      "prev_us_aqi": 87,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     },
     {
       "pincode": "560066",
@@ -49,7 +56,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "Karnataka RERA",
       "rera_url": "https://rera.karnataka.gov.in/",
-      "notes": "ITPL/Metro Purple Line; verify Cauvery vs borewell water supply"
+      "notes": "ITPL/Metro Purple Line; verify Cauvery vs borewell water supply",
+      "prev_us_aqi": 87,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     },
     {
       "pincode": "560102",
@@ -65,7 +75,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "Karnataka RERA",
       "rera_url": "https://rera.karnataka.gov.in/",
-      "notes": "Planned sectors; strong startup & PG ecosystem"
+      "notes": "Planned sectors; strong startup & PG ecosystem",
+      "prev_us_aqi": 87,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     },
     {
       "pincode": "400050",
@@ -81,7 +94,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "MahaRERA",
       "rera_url": "https://maharera.maharashtra.gov.in/",
-      "notes": "Western Line access; coastal humidity & older society redevelopment"
+      "notes": "Western Line access; coastal humidity & older society redevelopment",
+      "prev_us_aqi": 124,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     },
     {
       "pincode": "400076",
@@ -97,7 +113,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "MahaRERA",
       "rera_url": "https://maharera.maharashtra.gov.in/",
-      "notes": "JVLR & IIT Bombay corridor; lake-adjacent microclimate"
+      "notes": "JVLR & IIT Bombay corridor; lake-adjacent microclimate",
+      "prev_us_aqi": 124,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     },
     {
       "pincode": "400013",
@@ -113,7 +132,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "MahaRERA",
       "rera_url": "https://maharera.maharashtra.gov.in/",
-      "notes": "High-rise commercial/residential; check monsoon waterlogging on arterial roads"
+      "notes": "High-rise commercial/residential; check monsoon waterlogging on arterial roads",
+      "prev_us_aqi": 185,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     },
     {
       "pincode": "411057",
@@ -129,7 +151,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "MahaRERA",
       "rera_url": "https://maharera.maharashtra.gov.in/",
-      "notes": "IT Park phases 1-3; Metro Line 3 corridor"
+      "notes": "IT Park phases 1-3; Metro Line 3 corridor",
+      "prev_us_aqi": 149,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     },
     {
       "pincode": "411014",
@@ -145,7 +170,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "MahaRERA",
       "rera_url": "https://maharera.maharashtra.gov.in/",
-      "notes": "Airport & EON IT Park proximity"
+      "notes": "Airport & EON IT Park proximity",
+      "prev_us_aqi": 124,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     },
     {
       "pincode": "122002",
@@ -161,7 +189,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "HRERA",
       "rera_url": "https://haryanarera.gov.in/",
-      "notes": "Rapid Metro; check winter AQI & society power backup"
+      "notes": "Rapid Metro; check winter AQI & society power backup",
+      "prev_us_aqi": 149,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     },
     {
       "pincode": "122018",
@@ -177,7 +208,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "HRERA",
       "rera_url": "https://haryanarera.gov.in/",
-      "notes": "Gated townships; verify HRERA registration & water tanker dependency"
+      "notes": "Gated townships; verify HRERA registration & water tanker dependency",
+      "prev_us_aqi": 149,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     },
     {
       "pincode": "201301",
@@ -193,7 +227,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "UP-RERA",
       "rera_url": "https://www.up-rera.in/",
-      "notes": "Blue/Aqua Metro; verify UP-RERA & registry status"
+      "notes": "Blue/Aqua Metro; verify UP-RERA & registry status",
+      "prev_us_aqi": 149,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     },
     {
       "pincode": "110016",
@@ -209,7 +246,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "Delhi RERA",
       "rera_url": "https://rera.delhi.gov.in/",
-      "notes": "Yellow/Magenta Metro; park-facing blocks have lower noise"
+      "notes": "Yellow/Magenta Metro; park-facing blocks have lower noise",
+      "prev_us_aqi": 149,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     },
     {
       "pincode": "500081",
@@ -225,7 +265,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "Telangana RERA",
       "rera_url": "https://rera.telangana.gov.in/",
-      "notes": "Blue Metro Line; major IT corridor"
+      "notes": "Blue Metro Line; major IT corridor",
+      "prev_us_aqi": 137,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     },
     {
       "pincode": "500032",
@@ -241,7 +284,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "Telangana RERA",
       "rera_url": "https://rera.telangana.gov.in/",
-      "notes": "Financial District proximity; verify Telangana RERA & HMWS&SB water"
+      "notes": "Financial District proximity; verify Telangana RERA & HMWS&SB water",
+      "prev_us_aqi": 137,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     },
     {
       "pincode": "600042",
@@ -257,7 +303,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "TNRERA",
       "rera_url": "https://rera.tn.gov.in/",
-      "notes": "MRTS access; check street elevation & November monsoon drainage"
+      "notes": "MRTS access; check street elevation & November monsoon drainage",
+      "prev_us_aqi": 105,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     },
     {
       "pincode": "600119",
@@ -273,7 +322,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "TNRERA",
       "rera_url": "https://rera.tn.gov.in/",
-      "notes": "OMR IT corridor; verify groundwater TDS & flood history"
+      "notes": "OMR IT corridor; verify groundwater TDS & flood history",
+      "prev_us_aqi": 105,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     },
     {
       "pincode": "700091",
@@ -289,7 +341,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "WBRERA",
       "rera_url": "https://rera.wb.gov.in/",
-      "notes": "East-West Metro; IT & planned residential blocks"
+      "notes": "East-West Metro; IT & planned residential blocks",
+      "prev_us_aqi": 216,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     },
     {
       "pincode": "380015",
@@ -305,7 +360,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "GujRERA",
       "rera_url": "https://gujrera.gujarat.gov.in/",
-      "notes": "SG Highway & BRTS access; verify GujRERA"
+      "notes": "SG Highway & BRTS access; verify GujRERA",
+      "prev_us_aqi": 107,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     },
     {
       "pincode": "302017",
@@ -321,7 +379,10 @@
       "aqi_time": "2026-12-09T17:00",
       "rera_portal": "Rajasthan RERA",
       "rera_url": "https://rera.rajasthan.gov.in/",
-      "notes": "Airport & JLN Marg proximity; verify Rajasthan RERA"
+      "notes": "Airport & JLN Marg proximity; verify Rajasthan RERA",
+      "prev_us_aqi": 98,
+      "aqi_delta": 0.0,
+      "aqi_spike": false
     }
   ]
 }
