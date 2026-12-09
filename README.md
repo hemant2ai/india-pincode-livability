@@ -1,5 +1,12 @@
 # india-pincode-livability
 
+[![CI](https://github.com/hemant2ai/india-pincode-livability/actions/workflows/ci.yml/badge.svg)](https://github.com/hemant2ai/india-pincode-livability/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+## Why Use This Instead of Broker Portals?
+
+Property portals highlight glossy amenities while hiding air quality, summer tanker dependency, monsoon waterlogging, and RERA verification. This tool combines **live AQI + CPCB NAQI estimates**, **AQI spike detection** across syncs, **direct State RERA portal links**, and a browser-saved due-diligence checklist — with zero broker spin.
+
 **Broker-free Indian neighbourhood check by pincode: live AQI, CPCB NAQI estimates, water/flood notes, and State RERA links.**
 
 > **Known Limits, Data Licenses & Disclaimer (Read Before Use)**
