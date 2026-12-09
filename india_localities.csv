@@ -1,0 +1,21 @@
+pincode,locality,city,state,lat,lon,us_aqi,aqi_category,pm2_5,pm10,aqi_time,rera_portal,rera_url,notes
+560038,Indiranagar,Bengaluru,Karnataka,12.9784,77.6408,87,Moderate,35.6,38.1,2026-12-09T17:00,Karnataka RERA,https://rera.karnataka.gov.in/,Metro Purple Line; high walkability
+560034,Koramangala,Bengaluru,Karnataka,12.9352,77.6245,87,Moderate,35.6,38.1,2026-12-09T17:00,Karnataka RERA,https://rera.karnataka.gov.in/,Startup hub; check low-lying blocks for monsoon drainage
+560066,Whitefield,Bengaluru,Karnataka,12.9698,77.75,87,Moderate,35.6,38.1,2026-12-09T17:00,Karnataka RERA,https://rera.karnataka.gov.in/,ITPL/Metro Purple Line; verify Cauvery vs borewell water supply
+560102,HSR Layout,Bengaluru,Karnataka,12.9121,77.6446,87,Moderate,35.6,38.1,2026-12-09T17:00,Karnataka RERA,https://rera.karnataka.gov.in/,Planned sectors; strong startup & PG ecosystem
+400050,Bandra West,Mumbai,Maharashtra,19.0596,72.8295,124,Unhealthy (Sensitive),54.1,58.6,2026-12-09T17:00,MahaRERA,https://maharera.maharashtra.gov.in/,Western Line access; coastal humidity & older society redevelopment
+400076,Powai,Mumbai,Maharashtra,19.1176,72.906,124,Unhealthy (Sensitive),54.1,58.6,2026-12-09T17:00,MahaRERA,https://maharera.maharashtra.gov.in/,JVLR & IIT Bombay corridor; lake-adjacent microclimate
+400013,Lower Parel,Mumbai,Maharashtra,18.9977,72.8376,185,Unhealthy,62.4,66.6,2026-12-09T17:00,MahaRERA,https://maharera.maharashtra.gov.in/,High-rise commercial/residential; check monsoon waterlogging on arterial roads
+411057,Hinjewadi,Pune,Maharashtra,18.5913,73.7389,149,Unhealthy (Sensitive),78.5,79.9,2026-12-09T17:00,MahaRERA,https://maharera.maharashtra.gov.in/,IT Park phases 1-3; Metro Line 3 corridor
+411014,Viman Nagar,Pune,Maharashtra,18.5679,73.9143,124,Unhealthy (Sensitive),59.8,61.0,2026-12-09T17:00,MahaRERA,https://maharera.maharashtra.gov.in/,Airport & EON IT Park proximity
+122002,DLF Phase 1-3 / Cyber City,Gurugram,Haryana,28.495,77.0895,149,Unhealthy (Sensitive),92.2,93.6,2026-12-09T17:00,HRERA,https://haryanarera.gov.in/,Rapid Metro; check winter AQI & society power backup
+122018,Sohna Road / Sector 49,Gurugram,Haryana,28.4125,77.0422,149,Unhealthy (Sensitive),92.2,93.6,2026-12-09T17:00,HRERA,https://haryanarera.gov.in/,Gated townships; verify HRERA registration & water tanker dependency
+201301,Sector 15-62,Noida,Uttar Pradesh,28.5855,77.31,149,Unhealthy (Sensitive),92.2,93.6,2026-12-09T17:00,UP-RERA,https://www.up-rera.in/,Blue/Aqua Metro; verify UP-RERA & registry status
+110016,Hauz Khas,New Delhi,Delhi,28.5494,77.2001,149,Unhealthy (Sensitive),92.2,93.6,2026-12-09T17:00,Delhi RERA,https://rera.delhi.gov.in/,Yellow/Magenta Metro; park-facing blocks have lower noise
+500081,Madhapur / HITEC City,Hyderabad,Telangana,17.4486,78.3908,137,Unhealthy (Sensitive),54.1,55.8,2026-12-09T17:00,Telangana RERA,https://rera.telangana.gov.in/,Blue Metro Line; major IT corridor
+500032,Gachibowli,Hyderabad,Telangana,17.4401,78.3489,137,Unhealthy (Sensitive),54.1,55.8,2026-12-09T17:00,Telangana RERA,https://rera.telangana.gov.in/,Financial District proximity; verify Telangana RERA & HMWS&SB water
+600042,Velachery,Chennai,Tamil Nadu,12.9815,80.218,105,Unhealthy (Sensitive),49.6,59.1,2026-12-09T17:00,TNRERA,https://rera.tn.gov.in/,MRTS access; check street elevation & November monsoon drainage
+600119,Sholinganallur (OMR),Chennai,Tamil Nadu,12.901,80.2279,105,Unhealthy (Sensitive),49.6,59.1,2026-12-09T17:00,TNRERA,https://rera.tn.gov.in/,OMR IT corridor; verify groundwater TDS & flood history
+700091,Salt Lake Sector V,Kolkata,West Bengal,22.5726,88.4339,216,Very Unhealthy,170.0,172.3,2026-12-09T17:00,WBRERA,https://rera.wb.gov.in/,East-West Metro; IT & planned residential blocks
+380015,Satellite / Prahlad Nagar,Ahmedabad,Gujarat,23.0258,72.5078,107,Unhealthy (Sensitive),44.0,56.7,2026-12-09T17:00,GujRERA,https://gujrera.gujarat.gov.in/,SG Highway & BRTS access; verify GujRERA
+302017,Malviya Nagar,Jaipur,Rajasthan,26.8549,75.8243,98,Moderate,38.5,41.1,2026-12-09T17:00,Rajasthan RERA,https://rera.rajasthan.gov.in/,Airport & JLN Marg proximity; verify Rajasthan RERA

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PinCode Locality Radar — Honest Indian Neighbourhood & RERA Check</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --border: #1f2937;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --accent: #38bdf8;
+      --good: #22c55e;
+      --warn: #f59e0b;
+      --bad: #ef4444;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1120px; margin: 0 auto; padding: 24px 16px 56px; }
+    header h1 { margin: 0 0 6px; font-size: 1.8rem; }
+    header p { margin: 0; color: var(--muted); }
+    .toolbar {
+      display: grid;
+      grid-template-columns: 1fr auto auto;
+      gap: 10px;
+      margin: 20px 0;
+    }
+    @media (max-width: 720px) {
+      .toolbar { grid-template-columns: 1fr; }
+    }
+    input, select, button {
+      background: var(--card);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 0.95rem;
+    }
+    button {
+      background: var(--accent);
+      color: #082f49;
+      font-weight: 600;
+      cursor: pointer;
+      border: none;
+    }
+    button:hover { opacity: 0.92; }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 18px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 14px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+    .pin { font-family: monospace; font-size: 0.85rem; color: var(--accent); }
+    .badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+    }
+    .b-good { background: rgba(34,197,94,0.18); color: var(--good); }
+    .b-warn { background: rgba(245,158,11,0.18); color: var(--warn); }
+    .b-bad  { background: rgba(239,68,68,0.18); color: var(--bad); }
+    .meta { color: var(--muted); font-size: 0.88rem; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .checklist label { display: block; margin: 6px 0; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>PinCode Locality Radar</h1>
+      <p>Broker-free Indian neighbourhood check: live Open-Meteo AQI, direct State RERA portals, and on-site due-diligence.</p>
+    </header>
+
+    <div class="panel">
+      <strong>Live Any-Pincode Lookup (India)</strong>
+      <div class="toolbar" style="margin:10px 0 6px;">
+        <input id="livePin" type="text" placeholder="Enter any 6-digit Indian pincode or area (e.g. 560001 or Bandra)" />
+        <button id="lookupBtn" type="button">Check Live AQI</button>
+      </div>
+      <div id="liveResult" class="meta">Uses OpenStreetMap Nominatim + Open-Meteo Air Quality in your browser.</div>
+    </div>
+
+    <div class="toolbar">
+      <input id="searchBox" type="search" placeholder="Filter tracked localities by pincode, area, city, or notes..." />
+      <select id="cityFilter"><option value="">All Cities</option></select>
+      <a href="./india_localities.csv" download style="align-self:center;">Download CSV</a>
+    </div>
+
+    <div id="summary" class="meta" style="margin-bottom:12px;">Loading localities...</div>
+    <div id="cards" class="grid"></div>
+
+    <div class="panel checklist" style="margin-top:24px;">
+      <strong>Broker-Free Renting &amp; Buying Due-Diligence Checklist</strong>
+      <label><input type="checkbox" /> Verify project &amp; developer history on the official State RERA portal (linked on each card).</label>
+      <label><input type="checkbox" /> Ask neighbours about municipal water vs tanker frequency during March–June.</label>
+      <label><input type="checkbox" /> Check street drainage / basement waterlogging marks before signing a lease.</label>
+      <label><input type="checkbox" /> Test mobile &amp; fiber broadband inside the actual flat, not just the lobby.</label>
+      <label><input type="checkbox" /> Confirm society DG power backup charges, move-in fees, and visitor parking rules in writing.</label>
+    </div>
+  </div>
+
+  <script>
+    let allLocalities = [];
+
+    function badgeClass(aqi) {
+      if (aqi === null || aqi === undefined) return "b-warn";
+      if (aqi <= 50) return "b-good";
+      if (aqi <= 150) return "b-warn";
+      return "b-bad";
+    }
+
+    function renderCards() {
+      const q = document.getElementById("searchBox").value.trim().toLowerCase();
+      const city = document.getElementById("cityFilter").value;
+      const filtered = allLocalities.filter(item => {
+        if (city && item.city !== city) return false;
+        if (!q) return true;
+        return [item.pincode, item.locality, item.city, item.state, item.notes]
+          .join(" ").toLowerCase().includes(q);
+      });
+
+      document.getElementById("summary").textContent =
+        `Showing ${filtered.length} of ${allLocalities.length} tracked Indian localities.`;
+
+      const container = document.getElementById("cards");
+      container.innerHTML = filtered.map(item => {
+        const aqiText = item.us_aqi !== null && item.us_aqi !== undefined
+          ? `US AQI ${item.us_aqi} · ${item.aqi_category}`
+          : "AQI Unavailable";
+        const pmText = item.pm2_5 !== null && item.pm2_5 !== undefined
+          ? `PM2.5: ${item.pm2_5} µg/m³ · PM10: ${item.pm10 ?? "—"} µg/m³`
+          : "PM2.5/PM10 unavailable";
+        const reraLink = item.rera_url
+          ? `<a href="${item.rera_url}" target="_blank" rel="noopener">Verify on ${item.rera_portal} ↗</a>`
+          : item.rera_portal;
+        return `
+          <div class="card">
+            <div class="top">
+              <strong>${item.locality}, ${item.city}</strong>
+              <span class="pin">${item.pincode}</span>
+            </div>
+            <div><span class="badge ${badgeClass(item.us_aqi)}">${aqiText}</span></div>
+            <div class="meta">${pmText}</div>
+            <div class="meta">${item.notes}</div>
+            <div class="meta">${reraLink}</div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    async function lookupLivePincode() {
+      const q = document.getElementById("livePin").value.trim();
+      const out = document.getElementById("liveResult");
+      if (!q) return;
+      out.textContent = "Looking up coordinates and live AQI...";
+      try {
+        const geoUrl = `https://nominatim.openstreetmap.org/search?format=json&countrycodes=in&limit=1&q=${encodeURIComponent(q)}`;
+        const geoResp = await fetch(geoUrl);
+        const geo = await geoResp.json();
+        if (!geo.length) {
+          out.textContent = "No Indian location matched that query.";
+          return;
+        }
+        const { lat, lon, display_name } = geo[0];
+        const aqiUrl = `https://air-quality-api.open-meteo.com/v1/air-quality?latitude=${lat}&longitude=${lon}&current=pm10,pm2_5,us_aqi`;
+        const aqiResp = await fetch(aqiUrl);
+        const aqiJson = await aqiResp.json();
+        const cur = aqiJson.current || {};
+        out.textContent = `${display_name} -> US AQI: ${cur.us_aqi ?? "—"} | PM2.5: ${cur.pm2_5 ?? "—"} µg/m³ | PM10: ${cur.pm10 ?? "—"} µg/m³`;
+      } catch (err) {
+        out.textContent = "Live lookup failed: " + err.message;
+      }
+    }
+
+    async function init() {
+      const resp = await fetch("./data/localities.json");
+      const data = await resp.json();
+      allLocalities = data.localities || [];
+      const cities = [...new Set(allLocalities.map(x => x.city))].sort();
+      const sel = document.getElementById("cityFilter");
+      cities.forEach(c => {
+        const opt = document.createElement("option");
+        opt.value = c;
+        opt.textContent = c;
+        sel.appendChild(opt);
+      });
+      renderCards();
+    }
+
+    document.getElementById("searchBox").addEventListener("input", renderCards);
+    document.getElementById("cityFilter").addEventListener("change", renderCards);
+    document.getElementById("lookupBtn").addEventListener("click", lookupLivePincode);
+    init();
+  </script>
+</body>
+</html>

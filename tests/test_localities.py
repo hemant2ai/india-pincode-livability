@@ -1,0 +1,29 @@
+import unittest
+
+from sync_localities import SEED_LOCALITIES, build_locality_record, classify_aqi
+
+
+class TestPinCodeLocalityRadar(unittest.TestCase):
+    def test_classify_aqi_ranges(self) -> None:
+        self.assertEqual(classify_aqi(None), "Unknown")
+        self.assertEqual(classify_aqi(38), "Good")
+        self.assertEqual(classify_aqi(85), "Moderate")
+        self.assertEqual(classify_aqi(140), "Unhealthy (Sensitive)")
+        self.assertEqual(classify_aqi(180), "Unhealthy")
+        self.assertEqual(classify_aqi(250), "Very Unhealthy")
+        self.assertEqual(classify_aqi(340), "Hazardous")
+
+    def test_build_locality_record_attaches_rera_and_handles_missing_aqi(self) -> None:
+        seed = SEED_LOCALITIES[0]
+        rec = build_locality_record(seed, None)
+        self.assertEqual(rec["pincode"], "560038")
+        self.assertEqual(rec["aqi_category"], "Unknown")
+        self.assertIn("karnataka.gov.in", rec["rera_url"])
+
+        rec_live = build_locality_record(seed, {"us_aqi": 72, "pm2_5": 21.5, "pm10": 40.0})
+        self.assertEqual(rec_live["aqi_category"], "Moderate")
+        self.assertEqual(rec_live["pm2_5"], 21.5)
+
+
+if __name__ == "__main__":
+    unittest.main()
