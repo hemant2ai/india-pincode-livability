@@ -18,25 +18,25 @@ Property portals highlight glossy amenities while hiding air quality, summer tan
 ## Live Snapshot
 
 <!-- SNAPSHOT:START -->
-_Last synced: `2026-12-12T14:13:26Z` | Tracked pincodes: **40**_
+_Last synced: `2026-12-13T12:34:02Z` | Tracked pincodes: **40**_
 
 | Pincode | Locality | City | US AQI | CPCB NAQI (est.) | RERA Portal |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `560038` | Indiranagar | Bengaluru | 96 (Moderate) | 42 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
-| `560034` | Koramangala | Bengaluru | 96 (Moderate) | 42 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
-| `560066` | Whitefield | Bengaluru | 96 (Moderate) | 42 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
-| `560102` | HSR Layout | Bengaluru | 96 (Moderate) | 42 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
-| `560037` | Marathahalli | Bengaluru | 96 (Moderate) | 42 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
-| `560103` | Bellandur | Bengaluru | 96 (Moderate) | 42 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
-| `560048` | Mahadevapura | Bengaluru | 96 (Moderate) | 42 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
-| `560078` | JP Nagar | Bengaluru | 96 (Moderate) | 42 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
-| `400050` | Bandra West | Mumbai | 147 (Unhealthy (Sensitive)) | 53 (Satisfactory) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
-| `400076` | Powai | Mumbai | 147 (Unhealthy (Sensitive)) | 53 (Satisfactory) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
-| `400013` | Lower Parel | Mumbai | 180 (Unhealthy) | 62 (Satisfactory) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
-| `400053` | Andheri West | Mumbai | 147 (Unhealthy (Sensitive)) | 53 (Satisfactory) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
-| `400601` | Thane West (Ghodbunder) | Thane | 147 (Unhealthy (Sensitive)) | 53 (Satisfactory) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
-| `400703` | Vashi | Navi Mumbai | 147 (Unhealthy (Sensitive)) | 53 (Satisfactory) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
-| `411057` | Hinjewadi | Pune | 211 (Very Unhealthy) | 112 (Moderate) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
+| `560038` | Indiranagar | Bengaluru | 93 (Moderate) | 33 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
+| `560034` | Koramangala | Bengaluru | 93 (Moderate) | 33 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
+| `560066` | Whitefield | Bengaluru | 93 (Moderate) | 33 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
+| `560102` | HSR Layout | Bengaluru | 93 (Moderate) | 33 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
+| `560037` | Marathahalli | Bengaluru | 93 (Moderate) | 33 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
+| `560103` | Bellandur | Bengaluru | 93 (Moderate) | 33 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
+| `560048` | Mahadevapura | Bengaluru | 93 (Moderate) | 33 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
+| `560078` | JP Nagar | Bengaluru | 93 (Moderate) | 33 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
+| `400050` | Bandra West | Mumbai | 93 (Moderate) | 44 (Good) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
+| `400076` | Powai | Mumbai | 93 (Moderate) | 44 (Good) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
+| `400013` | Lower Parel | Mumbai | 124 (Unhealthy (Sensitive)) | 50 (Good) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
+| `400053` | Andheri West | Mumbai | 93 (Moderate) | 44 (Good) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
+| `400601` | Thane West (Ghodbunder) | Thane | 93 (Moderate) | 44 (Good) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
+| `400703` | Vashi | Navi Mumbai | 93 (Moderate) | 44 (Good) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
+| `411057` | Hinjewadi | Pune | 151 (Unhealthy) | 44 (Good) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
 <!-- SNAPSHOT:END -->
 
 ## Local Usage
