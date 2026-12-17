@@ -18,25 +18,25 @@ Property portals highlight glossy amenities while hiding air quality, summer tan
 ## Live Snapshot
 
 <!-- SNAPSHOT:START -->
-_Last synced: `2026-12-17T05:14:03Z` | Tracked pincodes: **40**_
+_Last synced: `2026-12-17T17:48:15Z` | Tracked pincodes: **40**_
 
 | Pincode | Locality | City | US AQI | CPCB NAQI (est.) | RERA Portal |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| `560038` | Indiranagar | Bengaluru | 81 (Moderate) | 28 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
-| `560034` | Koramangala | Bengaluru | 81 (Moderate) | 28 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
-| `560066` | Whitefield | Bengaluru | 81 (Moderate) | 28 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
-| `560102` | HSR Layout | Bengaluru | 81 (Moderate) | 28 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
-| `560037` | Marathahalli | Bengaluru | 81 (Moderate) | 28 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
-| `560103` | Bellandur | Bengaluru | 81 (Moderate) | 28 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
-| `560048` | Mahadevapura | Bengaluru | 81 (Moderate) | 28 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
-| `560078` | JP Nagar | Bengaluru | 81 (Moderate) | 28 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
-| `400050` | Bandra West | Mumbai | 172 (Unhealthy) | 139 (Moderate) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
-| `400076` | Powai | Mumbai | 172 (Unhealthy) | 139 (Moderate) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
-| `400013` | Lower Parel | Mumbai | 175 (Unhealthy) | 192 (Moderate) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
-| `400053` | Andheri West | Mumbai | 172 (Unhealthy) | 139 (Moderate) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
-| `400601` | Thane West (Ghodbunder) | Thane | 172 (Unhealthy) | 139 (Moderate) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
-| `400703` | Vashi | Navi Mumbai | 172 (Unhealthy) | 139 (Moderate) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
-| `411057` | Hinjewadi | Pune | Unavailable | — | [MahaRERA](https://maharera.maharashtra.gov.in/) |
+| `560038` | Indiranagar | Bengaluru | 74 (Moderate) | 47 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
+| `560034` | Koramangala | Bengaluru | 74 (Moderate) | 47 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
+| `560066` | Whitefield | Bengaluru | 74 (Moderate) | 47 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
+| `560102` | HSR Layout | Bengaluru | 74 (Moderate) | 47 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
+| `560037` | Marathahalli | Bengaluru | 74 (Moderate) | 47 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
+| `560103` | Bellandur | Bengaluru | 74 (Moderate) | 47 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
+| `560048` | Mahadevapura | Bengaluru | 74 (Moderate) | 47 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
+| `560078` | JP Nagar | Bengaluru | 74 (Moderate) | 47 (Good) | [Karnataka RERA](https://rera.karnataka.gov.in/) |
+| `400050` | Bandra West | Mumbai | 160 (Unhealthy) | 53 (Satisfactory) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
+| `400076` | Powai | Mumbai | 160 (Unhealthy) | 53 (Satisfactory) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
+| `400013` | Lower Parel | Mumbai | 169 (Unhealthy) | 58 (Satisfactory) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
+| `400053` | Andheri West | Mumbai | 160 (Unhealthy) | 53 (Satisfactory) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
+| `400601` | Thane West (Ghodbunder) | Thane | 160 (Unhealthy) | 53 (Satisfactory) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
+| `400703` | Vashi | Navi Mumbai | 160 (Unhealthy) | 53 (Satisfactory) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
+| `411057` | Hinjewadi | Pune | 167 (Unhealthy) | 137 (Moderate) | [MahaRERA](https://maharera.maharashtra.gov.in/) |
 <!-- SNAPSHOT:END -->
 
 ## Local Usage
